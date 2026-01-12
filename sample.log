@@ -1,0 +1,5 @@
+2026-01-11 10:12:01 INFO User login successful
+2026-01-11 10:13:45 WARNING Multiple failed login attempts
+2026-01-11 10:15:02 ERROR Authentication failure
+2026-01-11 10:17:10 INFO File accessed: report.pdf
+2026-01-11 10:18:55 ERROR Unauthorized access detected
